@@ -2,7 +2,7 @@
 
 An interactive football analytics app built with Streamlit, powered by [Statsbomb open data](https://github.com/statsbomb/open-data).
 
-**Live app:** [statsbomb-explorer.streamlit.app](https://statsbomb-explorer.streamlit.app) *(coming soon)*
+**Live app:** [statsbomb-explorer.streamlit.app](https://statsbomb-explorer-nmjlw8fmvqvr5aohdvzjgb.streamlit.app/)
 
 ---
 
